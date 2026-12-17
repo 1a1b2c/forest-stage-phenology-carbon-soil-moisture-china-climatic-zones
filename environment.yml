@@ -1,0 +1,27 @@
+# Environment used for the main analysis chain. Versions are the ones
+# measured in the environment that produced the derived tables.
+name: afm_rev
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9.25
+  - numpy=1.24.4
+  - pandas=1.4.4
+  - scipy=1.9.1
+  - scikit-learn=1.0.2
+  - matplotlib=3.5.2
+  - statsmodels=0.13.2
+  - shap=0.44.1
+  - joblib=1.1.0
+  # used by individual scripts (versions not pinned in the original record)
+  - patsy
+  - pygam
+  - pillow
+
+# GDAL/HDF4 and rasterio steps (s01, s02, s11a, s26, s47, s53, r22_01) ran in
+# a second environment, measured as:
+#   python=3.9.19
+#   gdal/osgeo=3.8.4
+#   pyproj=3.6.1
+#   rasterio=1.4.2

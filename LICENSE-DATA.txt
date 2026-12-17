@@ -1,0 +1,8 @@
+Derived tables in derived_tables/ are licensed under the
+Creative Commons Attribution 4.0 International License
+(CC-BY-4.0): https://creativecommons.org/licenses/by/4.0/
+
+They were derived from third-party datasets that are NOT
+redistributed here. Each source product remains under its own
+license and must be obtained from its provider; see README.md
+for the product list.

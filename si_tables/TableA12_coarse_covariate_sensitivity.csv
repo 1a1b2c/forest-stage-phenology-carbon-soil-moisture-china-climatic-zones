@@ -1,0 +1,4 @@
+﻿Variant,Models,Top-1 unchanged,Top-1 unchanged (%),Mean top-5 overlap (of 5)
+SA,102,81,79.4,4.11
+SB01,102,72,70.6,3.97
+SB05,96,48,50.0,2.90

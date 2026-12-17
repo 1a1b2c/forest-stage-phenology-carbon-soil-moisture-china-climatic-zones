@@ -1,0 +1,16 @@
+﻿Zone,Age level,Stage,Metric,n,GAM mean,GMM mean,Mean difference,Difference (%),GAM SD,GMM SD,GAM components,GMM components
+STZ,1,Young,EOS,3245,66.1,60.2,5.9,9.8,45.6,29.0,2,3
+STZ,1,Young,GSL,3245,257.1,240.4,16.6,6.9,38.4,28.4,1,2
+STZ,1,Young,SOS,3245,-0.6,5.8,6.4,110.9,35.9,21.1,1,3
+STZ,2,Half-mature,EOS,55531,83.5,68.4,15.1,22.1,48.3,21.6,1,3
+STZ,2,Half-mature,GSL,55531,263.0,249.0,14.0,5.6,34.0,22.1,1,2
+STZ,2,Half-mature,SOS,55531,5.8,5.5,0.3,5.3,38.4,15.9,1,3
+STZ,3,Near-mature,EOS,120599,85.4,71.2,14.2,19.9,40.9,15.1,1,3
+STZ,3,Near-mature,GSL,120599,260.7,250.4,10.3,4.1,30.3,17.6,1,3
+STZ,3,Near-mature,SOS,120599,20.0,6.8,13.1,191.9,50.5,15.0,1,3
+STZ,4,Mature,EOS,68987,71.7,69.9,1.8,2.6,67.3,20.3,1,2
+STZ,4,Mature,GSL,68987,255.1,243.1,12.0,4.9,32.1,21.7,1,3
+STZ,4,Mature,SOS,68987,17.4,12.8,4.6,35.9,53.0,20.5,1,3
+STZ,5,Over-mature,EOS,23291,35.6,54.0,18.4,34.1,68.2,20.3,1,3
+STZ,5,Over-mature,GSL,23291,214.9,220.4,5.5,2.5,50.0,29.3,1,2
+STZ,5,Over-mature,SOS,23291,12.9,19.7,6.7,34.1,62.6,27.0,1,3

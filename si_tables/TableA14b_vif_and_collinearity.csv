@@ -1,0 +1,23 @@
+﻿Zone,Predictor A,Predictor B,Spearman ρ
+CTZ,pre_mean,lat,-0.788
+CTZ,CO2_mean,dem,-0.817
+CTZ,EDDI,lon,0.805
+PZ,pre_mean,lon,0.704
+PZ,CO2_mean,lon,0.726
+MTZ,SC_PDSI,lon,0.740
+MTZ,pre_mean,lon,0.752
+MTZ,Tem_mean,lat,-0.826
+WTZ,Tem_mean,CO2_mean,0.785
+WTZ,Tem_mean,dem,-0.716
+WTZ,CO2_mean,lat,-0.731
+WTZ,dem,lon,-0.749
+TZ,dem,lat,0.723
+TZ,dem,lon,-0.745
+TZ,EDDI,lon,-0.806
+TZ,SC_PDSI,EDDI,-0.877
+TZ,Tem_mean,lat,-0.743
+TZ,CO2_mean,dem,-0.712
+TZ,Tem_mean,dem,-0.901
+TZ,Tem_mean,VPD,0.708
+TZ,CO2_mean,lon,0.789
+TZ,pre_mean,lat,-0.756

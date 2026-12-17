@@ -1,0 +1,7 @@
+﻿Component,Product,Native resolution,Depth or support,Reference period,Processing to 3 km,Unit conversion
+SOC,SoilGrids 2.0 `soc`,250 m,"0–5, 5–15, 15–30, 30–60, 60–100, 100–200 cm","Static model prediction from legacy soil profiles; the 2020 layer is a prediction, not a 2020 inventory",3 km product (`*_3000.tif`); native 250 m,dg kg⁻¹ → g kg⁻¹ (÷10)
+BD,SoilGrids 2.0 `bdod`,250 m,same six layers,as SOC,as SOC,cg cm⁻³ → kg m⁻³ (×10)
+AGBC,Chen et al. (2023),1 km,canopy,annual 2002–2021; 2020 layer used,3 × 3 mean (ArcGIS Aggregate MEAN),tC ha⁻¹ (= Mg C ha⁻¹)
+BGBC,Chen et al. (2023),1 km,root,annual 2002–2021; 2020 layer used,3 × 3 mean (ArcGIS Aggregate MEAN),tC ha⁻¹ (= Mg C ha⁻¹)
+SSM,"SSD_SMAP (Yang & Wang, 2023)",36 km,0–50 mm,daily 2015–2021; 2020 annual mean used,resampled to 3 km; no new information is added,m³ m⁻³
+Phenology,MCD12Q2 v6.1,500 m,—,2020,averaged to 3 km,DOY

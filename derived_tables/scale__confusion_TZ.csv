@@ -1,0 +1,6 @@
+,Young,HalfMature,NearMature,Mature,Overmature
+Young,0,0,0,0,0
+HalfMature,0,25,3,0,0
+NearMature,0,57,2733,196,0
+Mature,0,0,538,2272,928
+Overmature,0,0,0,6,2447

@@ -1,0 +1,221 @@
+﻿Zone,Sample,Threshold (%),Reference,Stage,n ref,n stage,Median difference (d),95% CI low,95% CI high,Interpretation
+CTZ,common range,15,Mature,Half-mature,13504,163,-7.75,-8.50,-5.25,within uncertainty
+CTZ,common range,15,Mature,Near-mature,13504,1724,-5.00,-5.51,-3.00,within uncertainty
+CTZ,common range,15,Mature,Over-mature,13504,5620,3.00,2.00,5.00,within uncertainty
+PZ,common range,15,Mature,Young,8987,179,1.25,-5.50,4.50,within uncertainty
+PZ,common range,15,Young,Half-mature,179,874,-6.00,-13.50,-2.50,within uncertainty
+PZ,common range,15,Mature,Half-mature,8987,874,-5.25,-8.50,1.00,within uncertainty
+PZ,common range,15,Young,Near-mature,179,3580,-3.00,-10.50,1.50,within uncertainty
+PZ,common range,15,Mature,Near-mature,8987,3580,0.00,-2.00,1.00,within uncertainty
+PZ,common range,15,Young,Mature,179,8987,-1.25,-4.50,5.50,within uncertainty
+PZ,common range,15,Young,Over-mature,179,10161,-12.00,-24.00,5.00,borderline
+PZ,common range,15,Mature,Over-mature,8987,10161,2.50,0.75,5.00,within uncertainty
+MTZ,common range,15,Mature,Young,26708,21188,-24.00,-27.00,-13.00,interpretable
+MTZ,common range,15,Young,Half-mature,21188,23160,3.50,2.00,4.50,within uncertainty
+MTZ,common range,15,Mature,Half-mature,26708,23160,-8.50,-11.50,-6.00,within uncertainty
+MTZ,common range,15,Young,Near-mature,21188,25315,19.00,14.00,24.00,interpretable
+MTZ,common range,15,Mature,Near-mature,26708,25315,0.00,-1.00,1.00,within uncertainty
+MTZ,common range,15,Young,Mature,21188,26708,24.00,13.00,27.00,interpretable
+MTZ,common range,15,Young,Over-mature,21188,9355,10.75,-6.00,23.00,borderline
+MTZ,common range,15,Mature,Over-mature,26708,9355,0.00,-4.00,1.00,within uncertainty
+WTZ,common range,15,Mature,Young,2171,14814,-5.25,-14.25,27.00,within uncertainty
+WTZ,common range,15,Young,Half-mature,14814,35358,3.00,1.00,4.00,within uncertainty
+WTZ,common range,15,Mature,Half-mature,2171,35358,6.00,0.25,11.00,within uncertainty
+WTZ,common range,15,Young,Near-mature,14814,8458,2.00,-3.50,8.50,within uncertainty
+WTZ,common range,15,Mature,Near-mature,2171,8458,0.75,-2.50,2.25,within uncertainty
+WTZ,common range,15,Young,Mature,14814,2171,5.25,-27.75,14.25,within uncertainty
+WTZ,common range,15,Young,Over-mature,14814,2797,-1.00,-5.80,9.39,within uncertainty
+WTZ,common range,15,Mature,Over-mature,2171,2797,-5.00,-8.00,-1.24,within uncertainty
+STZ,common range,15,Mature,Young,17877,1106,-10.00,-34.00,15.50,within uncertainty
+STZ,common range,15,Young,Half-mature,1106,17901,3.00,-0.50,6.00,within uncertainty
+STZ,common range,15,Mature,Half-mature,17877,17901,7.00,6.00,8.50,within uncertainty
+STZ,common range,15,Young,Near-mature,1106,39179,-1.50,-6.00,6.50,within uncertainty
+STZ,common range,15,Mature,Near-mature,17877,39179,5.00,4.00,5.51,within uncertainty
+STZ,common range,15,Young,Mature,1106,17877,10.00,-15.50,34.00,within uncertainty
+STZ,common range,15,Mature,Over-mature,17877,4072,-6.00,-9.00,-3.50,within uncertainty
+TZ,common range,15,Mature,Near-mature,2030,2078,-3.50,-8.00,3.00,within uncertainty
+TZ,common range,15,Mature,Over-mature,2030,821,-2.50,-8.25,1.50,within uncertainty
+CTZ,own range,15,Mature,Half-mature,13504,163,-7.75,-8.50,-5.00,within uncertainty
+CTZ,own range,15,Mature,Near-mature,13504,1724,-5.00,-5.50,-3.00,within uncertainty
+CTZ,own range,15,Mature,Over-mature,13504,5620,3.00,2.00,5.00,within uncertainty
+PZ,own range,15,Mature,Young,11719,231,-1.00,-3.25,4.50,within uncertainty
+PZ,own range,15,Young,Half-mature,231,1062,-4.25,-12.00,1.00,within uncertainty
+PZ,own range,15,Mature,Half-mature,11719,1062,-3.50,-8.00,6.75,within uncertainty
+PZ,own range,15,Young,Near-mature,231,4495,-1.00,-7.50,4.50,within uncertainty
+PZ,own range,15,Mature,Near-mature,11719,4495,0.00,-1.00,2.00,within uncertainty
+PZ,own range,15,Young,Mature,231,11719,1.00,-7.25,3.25,within uncertainty
+PZ,own range,15,Young,Over-mature,231,11850,-14.00,-21.25,2.75,borderline
+PZ,own range,15,Mature,Over-mature,11719,11850,2.00,1.00,5.00,within uncertainty
+MTZ,own range,15,Mature,Young,26807,21229,-23.75,-26.00,-13.00,interpretable
+MTZ,own range,15,Young,Half-mature,21229,23237,3.50,2.00,4.50,within uncertainty
+MTZ,own range,15,Mature,Half-mature,26807,23237,-8.50,-11.51,-6.00,within uncertainty
+MTZ,own range,15,Young,Near-mature,21229,25368,19.00,14.25,23.75,interpretable
+MTZ,own range,15,Mature,Near-mature,26807,25368,0.00,-1.00,1.00,within uncertainty
+MTZ,own range,15,Young,Mature,21229,26807,23.75,13.00,26.00,interpretable
+MTZ,own range,15,Young,Over-mature,21229,9379,10.75,-6.00,22.50,borderline
+MTZ,own range,15,Mature,Over-mature,26807,9379,0.00,-4.00,1.00,within uncertainty
+WTZ,own range,15,Mature,Young,2353,14902,-1.00,-14.00,19.50,within uncertainty
+WTZ,own range,15,Young,Half-mature,14902,35509,2.50,1.00,4.00,within uncertainty
+WTZ,own range,15,Mature,Half-mature,2353,35509,6.00,0.50,10.50,within uncertainty
+WTZ,own range,15,Young,Near-mature,14902,8707,0.50,-4.01,7.50,within uncertainty
+WTZ,own range,15,Mature,Near-mature,2353,8707,0.00,-3.00,2.00,within uncertainty
+WTZ,own range,15,Young,Mature,14902,2353,1.00,-19.50,14.00,within uncertainty
+WTZ,own range,15,Young,Over-mature,14902,2846,-1.00,-35.50,24.00,within uncertainty
+WTZ,own range,15,Mature,Over-mature,2353,2846,-6.00,-8.00,-1.50,within uncertainty
+STZ,own range,15,Mature,Young,30490,1637,-2.00,-16.50,8.15,within uncertainty
+STZ,own range,15,Young,Half-mature,1637,28302,2.00,0.00,4.00,within uncertainty
+STZ,own range,15,Mature,Half-mature,30490,28302,7.00,5.00,8.00,within uncertainty
+STZ,own range,15,Young,Near-mature,1637,63436,0.50,-2.50,3.50,within uncertainty
+STZ,own range,15,Mature,Near-mature,30490,63436,4.50,3.50,5.00,within uncertainty
+STZ,own range,15,Young,Mature,1637,30490,2.00,-14.00,16.50,within uncertainty
+STZ,own range,15,Young,Over-mature,1637,8604,5.00,-21.50,8.50,within uncertainty
+STZ,own range,15,Mature,Over-mature,30490,8604,-6.00,-7.00,-4.00,within uncertainty
+TZ,own range,15,Mature,Near-mature,4636,3348,-2.00,-4.50,2.00,within uncertainty
+TZ,own range,15,Mature,Over-mature,4636,2355,-0.50,-5.00,1.00,within uncertainty
+CTZ,common range,50,Mature,Half-mature,13504,163,-6.00,-7.25,-4.00,within uncertainty
+CTZ,common range,50,Mature,Near-mature,13504,1724,-5.00,-6.00,-4.00,within uncertainty
+CTZ,common range,50,Mature,Over-mature,13504,5620,2.00,1.00,4.00,within uncertainty
+PZ,common range,50,Mature,Young,8987,179,-0.50,-6.00,1.00,within uncertainty
+PZ,common range,50,Young,Half-mature,179,874,1.00,-5.25,2.51,within uncertainty
+PZ,common range,50,Mature,Half-mature,8987,874,-4.00,-6.00,1.00,within uncertainty
+PZ,common range,50,Young,Near-mature,179,3580,-1.00,-5.00,4.75,within uncertainty
+PZ,common range,50,Mature,Near-mature,8987,3580,0.00,-1.00,2.50,within uncertainty
+PZ,common range,50,Young,Mature,179,8987,0.50,-1.00,6.00,within uncertainty
+PZ,common range,50,Young,Over-mature,179,10161,-6.50,-15.00,0.00,within uncertainty
+PZ,common range,50,Mature,Over-mature,8987,10161,1.00,-0.76,1.50,within uncertainty
+MTZ,common range,50,Mature,Young,26708,21188,-23.50,-29.00,-19.00,interpretable
+MTZ,common range,50,Young,Half-mature,21188,23160,3.00,3.00,4.50,within uncertainty
+MTZ,common range,50,Mature,Half-mature,26708,23160,-13.00,-16.51,-10.49,borderline
+MTZ,common range,50,Young,Near-mature,21188,25315,19.00,14.50,23.01,interpretable
+MTZ,common range,50,Mature,Near-mature,26708,25315,-1.00,-2.00,0.00,within uncertainty
+MTZ,common range,50,Young,Mature,21188,26708,23.50,18.00,29.00,interpretable
+MTZ,common range,50,Young,Over-mature,21188,9355,15.50,1.50,24.50,interpretable
+MTZ,common range,50,Mature,Over-mature,26708,9355,1.00,-1.00,3.00,within uncertainty
+WTZ,common range,50,Mature,Young,2171,14814,-7.75,-18.75,12.50,within uncertainty
+WTZ,common range,50,Young,Half-mature,14814,35358,5.00,3.00,7.25,within uncertainty
+WTZ,common range,50,Mature,Half-mature,2171,35358,-1.00,-5.00,5.00,within uncertainty
+WTZ,common range,50,Young,Near-mature,14814,8458,10.00,4.50,16.50,within uncertainty
+WTZ,common range,50,Mature,Near-mature,2171,8458,-1.25,-3.25,1.00,within uncertainty
+WTZ,common range,50,Young,Mature,14814,2171,7.75,-14.00,18.00,within uncertainty
+WTZ,common range,50,Young,Over-mature,14814,2797,4.00,-23.50,10.50,within uncertainty
+WTZ,common range,50,Mature,Over-mature,2171,2797,-3.00,-6.26,-0.49,within uncertainty
+STZ,common range,50,Mature,Young,17877,1106,-13.00,-62.00,42.00,borderline
+STZ,common range,50,Young,Half-mature,1106,17901,-2.00,-5.50,6.01,within uncertainty
+STZ,common range,50,Mature,Half-mature,17877,17901,4.00,2.50,5.50,within uncertainty
+STZ,common range,50,Young,Near-mature,1106,39179,2.00,-5.00,5.00,within uncertainty
+STZ,common range,50,Mature,Near-mature,17877,39179,2.50,1.50,3.00,within uncertainty
+STZ,common range,50,Young,Mature,1106,17877,13.00,-42.00,62.00,borderline
+STZ,common range,50,Mature,Over-mature,17877,4072,-6.00,-9.00,-4.00,within uncertainty
+TZ,common range,50,Mature,Near-mature,2030,2078,2.00,-12.00,7.00,within uncertainty
+TZ,common range,50,Mature,Over-mature,2030,821,-4.25,-9.25,-0.25,within uncertainty
+CTZ,own range,50,Mature,Half-mature,13519,163,-6.00,-7.00,-4.00,within uncertainty
+CTZ,own range,50,Mature,Near-mature,13519,1725,-4.75,-5.50,-3.50,within uncertainty
+CTZ,own range,50,Mature,Over-mature,13519,5653,2.00,1.00,4.00,within uncertainty
+PZ,own range,50,Mature,Young,11698,206,-0.50,-6.00,1.00,within uncertainty
+PZ,own range,50,Young,Half-mature,206,1128,0.00,-12.00,3.00,within uncertainty
+PZ,own range,50,Mature,Half-mature,11698,1128,-3.50,-5.00,1.00,within uncertainty
+PZ,own range,50,Young,Near-mature,206,4037,-0.50,-5.50,3.00,within uncertainty
+PZ,own range,50,Mature,Near-mature,11698,4037,0.75,-1.00,2.75,within uncertainty
+PZ,own range,50,Young,Mature,206,11698,0.50,-1.00,6.00,within uncertainty
+PZ,own range,50,Young,Over-mature,206,11767,-6.50,-16.50,-0.50,within uncertainty
+PZ,own range,50,Mature,Over-mature,11698,11767,2.00,0.00,3.00,within uncertainty
+MTZ,own range,50,Mature,Young,28385,21443,-21.50,-27.50,-15.00,interpretable
+MTZ,own range,50,Young,Half-mature,21443,23556,3.00,2.50,4.00,within uncertainty
+MTZ,own range,50,Mature,Half-mature,28385,23556,-13.00,-16.51,-10.00,borderline
+MTZ,own range,50,Young,Near-mature,21443,25736,17.25,12.00,23.00,interpretable
+MTZ,own range,50,Mature,Near-mature,28385,25736,-1.00,-2.00,0.00,within uncertainty
+MTZ,own range,50,Young,Mature,21443,28385,21.50,15.00,27.50,interpretable
+MTZ,own range,50,Young,Over-mature,21443,11065,9.00,-8.00,19.00,within uncertainty
+MTZ,own range,50,Mature,Over-mature,28385,11065,1.00,-1.50,2.50,within uncertainty
+WTZ,own range,50,Mature,Young,2290,15129,-9.00,-19.50,12.50,within uncertainty
+WTZ,own range,50,Young,Half-mature,15129,35473,5.00,3.00,7.00,within uncertainty
+WTZ,own range,50,Mature,Half-mature,2290,35473,-1.00,-5.00,5.00,within uncertainty
+WTZ,own range,50,Young,Near-mature,15129,8495,10.50,4.50,16.25,within uncertainty
+WTZ,own range,50,Mature,Near-mature,2290,8495,-1.50,-3.00,1.00,within uncertainty
+WTZ,own range,50,Young,Mature,15129,2290,9.00,-12.50,19.50,within uncertainty
+WTZ,own range,50,Young,Over-mature,15129,3367,2.50,-23.50,14.50,within uncertainty
+WTZ,own range,50,Mature,Over-mature,2290,3367,-5.00,-6.50,-2.50,within uncertainty
+STZ,own range,50,Mature,Young,28412,1549,-7.00,-13.00,10.50,within uncertainty
+STZ,own range,50,Young,Half-mature,1549,30425,1.00,-5.00,4.01,within uncertainty
+STZ,own range,50,Mature,Half-mature,28412,30425,3.00,2.00,5.00,within uncertainty
+STZ,own range,50,Young,Near-mature,1549,66142,2.50,-4.00,6.50,within uncertainty
+STZ,own range,50,Mature,Near-mature,28412,66142,2.00,1.50,3.00,within uncertainty
+STZ,own range,50,Young,Mature,1549,28412,7.00,-10.50,13.00,within uncertainty
+STZ,own range,50,Mature,Over-mature,28412,5820,-5.00,-7.00,-3.00,within uncertainty
+TZ,own range,50,Mature,Half-mature,4352,179,2.75,-26.00,29.00,within uncertainty
+TZ,own range,50,Mature,Near-mature,4352,3205,1.00,-5.50,3.50,within uncertainty
+TZ,own range,50,Mature,Over-mature,4352,2146,-2.00,-5.50,-0.25,within uncertainty
+CTZ,common range,90,Mature,Half-mature,13504,163,-2.50,-4.00,-1.00,within uncertainty
+CTZ,common range,90,Mature,Near-mature,13504,1724,-3.00,-4.00,-1.00,within uncertainty
+CTZ,common range,90,Mature,Over-mature,13504,5620,2.00,0.00,3.00,within uncertainty
+PZ,common range,90,Mature,Young,8987,179,-0.50,-3.50,1.50,within uncertainty
+PZ,common range,90,Young,Half-mature,179,874,0.00,-2.50,2.00,within uncertainty
+PZ,common range,90,Mature,Half-mature,8987,874,-1.50,-2.50,1.50,within uncertainty
+PZ,common range,90,Young,Near-mature,179,3580,-0.25,-1.75,1.50,within uncertainty
+PZ,common range,90,Mature,Near-mature,8987,3580,0.00,-1.00,1.00,within uncertainty
+PZ,common range,90,Young,Mature,179,8987,0.50,-1.50,3.00,within uncertainty
+PZ,common range,90,Young,Over-mature,179,10161,-2.00,-10.00,-1.00,within uncertainty
+PZ,common range,90,Mature,Over-mature,8987,10161,0.00,-1.00,0.00,within uncertainty
+MTZ,common range,90,Mature,Young,26708,21188,-13.00,-15.50,-10.00,borderline
+MTZ,common range,90,Young,Half-mature,21188,23160,2.00,1.00,2.00,within uncertainty
+MTZ,common range,90,Mature,Half-mature,26708,23160,-9.00,-11.01,-6.50,within uncertainty
+MTZ,common range,90,Young,Near-mature,21188,25315,9.00,7.00,11.00,within uncertainty
+MTZ,common range,90,Mature,Near-mature,26708,25315,-1.00,-2.00,-1.00,within uncertainty
+MTZ,common range,90,Young,Mature,21188,26708,13.00,10.00,15.50,borderline
+MTZ,common range,90,Young,Over-mature,21188,9355,8.25,1.00,12.25,within uncertainty
+MTZ,common range,90,Mature,Over-mature,26708,9355,1.50,0.00,2.50,within uncertainty
+WTZ,common range,90,Mature,Young,2171,14814,1.75,-7.50,3.50,within uncertainty
+WTZ,common range,90,Young,Half-mature,14814,35358,4.00,3.00,4.50,within uncertainty
+WTZ,common range,90,Mature,Half-mature,2171,35358,0.25,-2.50,3.25,within uncertainty
+WTZ,common range,90,Young,Near-mature,14814,8458,9.00,4.00,15.00,within uncertainty
+WTZ,common range,90,Mature,Near-mature,2171,8458,0.00,-1.50,1.50,within uncertainty
+WTZ,common range,90,Young,Mature,14814,2171,-1.75,-3.50,7.75,within uncertainty
+WTZ,common range,90,Young,Over-mature,14814,2797,-1.00,-10.00,4.50,within uncertainty
+WTZ,common range,90,Mature,Over-mature,2171,2797,-1.50,-3.25,0.50,within uncertainty
+STZ,common range,90,Mature,Young,17877,1106,-22.50,-46.50,-0.50,interpretable
+STZ,common range,90,Young,Half-mature,1106,17901,-0.50,-4.00,4.00,within uncertainty
+STZ,common range,90,Mature,Half-mature,17877,17901,0.00,-1.50,1.00,within uncertainty
+STZ,common range,90,Young,Near-mature,1106,39179,5.00,-5.00,17.00,within uncertainty
+STZ,common range,90,Mature,Near-mature,17877,39179,0.00,-1.00,0.50,within uncertainty
+STZ,common range,90,Young,Mature,1106,17877,22.50,0.50,46.50,interpretable
+STZ,common range,90,Mature,Over-mature,17877,4072,-2.50,-4.00,-1.50,within uncertainty
+TZ,common range,90,Mature,Near-mature,2030,2078,-1.50,-4.00,0.00,within uncertainty
+TZ,common range,90,Mature,Over-mature,2030,821,-2.00,-6.01,1.50,within uncertainty
+CTZ,own range,90,Mature,Half-mature,13519,163,-2.50,-4.50,-1.00,within uncertainty
+CTZ,own range,90,Mature,Near-mature,13519,1725,-2.50,-4.00,-1.00,within uncertainty
+CTZ,own range,90,Mature,Over-mature,13519,5653,2.00,0.00,3.00,within uncertainty
+PZ,own range,90,Mature,Young,11226,248,0.00,-3.50,4.50,within uncertainty
+PZ,own range,90,Young,Half-mature,248,1442,1.00,-1.50,2.50,within uncertainty
+PZ,own range,90,Mature,Half-mature,11226,1442,1.50,-1.50,5.00,within uncertainty
+PZ,own range,90,Young,Near-mature,248,4411,-0.25,-1.50,1.25,within uncertainty
+PZ,own range,90,Mature,Near-mature,11226,4411,0.50,0.00,1.00,within uncertainty
+PZ,own range,90,Young,Mature,248,11226,0.00,-4.50,3.50,within uncertainty
+PZ,own range,90,Young,Over-mature,248,13093,-3.00,-10.00,-1.00,within uncertainty
+PZ,own range,90,Mature,Over-mature,11226,13093,0.25,0.00,1.00,within uncertainty
+MTZ,own range,90,Mature,Young,28388,21405,-12.50,-15.00,-9.50,borderline
+MTZ,own range,90,Young,Half-mature,21405,23485,1.75,1.00,2.00,within uncertainty
+MTZ,own range,90,Mature,Half-mature,28388,23485,-7.75,-10.00,-6.00,within uncertainty
+MTZ,own range,90,Young,Near-mature,21405,25715,8.00,6.50,10.00,within uncertainty
+MTZ,own range,90,Mature,Near-mature,28388,25715,-1.00,-2.00,-1.00,within uncertainty
+MTZ,own range,90,Young,Mature,21405,28388,12.50,8.99,15.00,borderline
+MTZ,own range,90,Young,Over-mature,21405,11099,4.00,-5.50,11.00,within uncertainty
+MTZ,own range,90,Mature,Over-mature,28388,11099,1.00,0.00,2.00,within uncertainty
+WTZ,own range,90,Mature,Young,2448,15056,-1.75,-6.00,2.75,within uncertainty
+WTZ,own range,90,Young,Half-mature,15056,35496,4.00,3.00,4.50,within uncertainty
+WTZ,own range,90,Mature,Half-mature,2448,35496,0.00,-2.50,3.00,within uncertainty
+WTZ,own range,90,Young,Near-mature,15056,8718,9.00,3.50,13.50,within uncertainty
+WTZ,own range,90,Mature,Near-mature,2448,8718,-0.75,-1.75,1.50,within uncertainty
+WTZ,own range,90,Young,Mature,15056,2448,1.75,-2.75,6.00,within uncertainty
+WTZ,own range,90,Young,Over-mature,15056,3424,1.00,-7.00,1.00,within uncertainty
+WTZ,own range,90,Mature,Over-mature,2448,3424,-2.25,-4.00,-0.50,within uncertainty
+STZ,own range,90,Mature,Young,26557,1611,-3.50,-12.50,-1.00,within uncertainty
+STZ,own range,90,Young,Half-mature,1611,26403,1.00,-1.00,3.00,within uncertainty
+STZ,own range,90,Mature,Half-mature,26557,26403,-0.50,-1.00,0.50,within uncertainty
+STZ,own range,90,Young,Near-mature,1611,59003,3.50,-1.00,6.50,within uncertainty
+STZ,own range,90,Mature,Near-mature,26557,59003,0.00,-1.00,0.00,within uncertainty
+STZ,own range,90,Young,Mature,1611,26557,3.50,1.00,8.00,within uncertainty
+STZ,own range,90,Young,Over-mature,1611,5880,-2.50,-3.00,3.00,within uncertainty
+STZ,own range,90,Mature,Over-mature,26557,5880,-2.75,-4.00,-1.00,within uncertainty
+TZ,own range,90,Mature,Half-mature,2501,174,1.00,-10.00,3.00,within uncertainty
+TZ,own range,90,Mature,Near-mature,2501,3076,-1.50,-4.00,0.50,within uncertainty
+TZ,own range,90,Mature,Over-mature,2501,1035,-1.50,-5.00,0.00,within uncertainty

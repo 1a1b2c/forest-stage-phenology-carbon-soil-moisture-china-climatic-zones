@@ -1,0 +1,14 @@
+﻿predictor,dataset,native_resolution,resampling,effective_support_km,role,coarser_than_3km,used_in_SA,note
+LST (Tem_mean),"TRIMS (Tang et al., 2024)",1 km,area-weighted mean,1 km,fine,no,yes,
+Precipitation (pre_mean),Peng et al. (2019),1 km,area-weighted mean,1 km,fine,no,yes,
+CO2 (CO2_mean),OCO2_GEOS_L3CO2_MONTH,0.5° × 0.625°,nearest containing cell,56 × 57 km,coarse,yes,no,"National range in 2020 is small (~405–415 ppm), so this predictor is effectively a regional constant."
+SSR,"ERA5 net radiation (Wang, 2021)",delivered 0.05° / effective 0.25°,nearest containing cell,28 km (effective support 0.25°),coarse,yes,no,Delivered on a 0.05° grid produced by CDO interpolation from 0.25°; the effective support remains 0.25°. Both numbers must be reported.
+VPD,CHM_Drought v1.0,0.1°,nearest containing cell,11 km,coarse,yes,yes,
+EDDI,CHM_Drought v1.0,0.1°,nearest containing cell,11 km,coarse,yes,yes,
+SC_PDSI,CHM_Drought v1.0,0.1°,nearest containing cell,11 km,coarse,yes,yes,
+Longitude (lon),3 km grid centre,0.027°,—,3 km,grid,no,yes,
+Latitude (lat),3 km grid centre,0.027°,—,3 km,grid,no,yes,
+Elevation (dem),GEBCO_2020,15″ (≈450 m),area-weighted mean,0.45 km,fine,no,yes,
+Slope (slope),derived from GEBCO_2020 on a 0.029° grid,0.029° (≈3.2 km),"computed on the 0.029° aggregated DEM, then assigned to the containing cell",3.2 km,grid,no,yes,"Computed by the ArcGIS Slope and Aspect tools on a 7 × 7 mean aggregation of the 15″ GEBCO grid: the 0.029° block is 8% wider than the 0.027° analysis grid, so the support is at, not below, the analysis scale."
+Aspect (aspect),derived from GEBCO_2020 on a 0.029° grid,0.029° (≈3.2 km),"computed on the 0.029° aggregated DEM, then assigned to the containing cell",3.2 km,grid,no,yes,"Computed by the ArcGIS Slope and Aspect tools on a 7 × 7 mean aggregation of the 15″ GEBCO grid: the 0.029° block is 8% wider than the 0.027° analysis grid, so the support is at, not below, the analysis scale."
+Forest age,Cheng et al. (2024b),30 m,area-weighted mean,0.03 km,fine,no,yes,

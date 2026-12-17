@@ -1,0 +1,19 @@
+zone,var,n,k,n_stages,H,p,epsilon2,stage_means
+CTZ,GSL,21048,5,5,965.3,1.1929824958816496e-207,0.0457,Young=153.97; HalfMature=155.34; NearMature=155.34; Mature=160.65; Overmature=161.77
+CTZ,SOS,21048,5,5,1448.2,0.0,0.0686,Young=123.31; HalfMature=122.95; NearMature=121.97; Mature=117.39; Overmature=115.70
+CTZ,EOS,21048,5,5,258.2,1.1205114011136245e-54,0.0121,Young=277.28; HalfMature=278.29; NearMature=277.31; Mature=278.04; Overmature=277.47
+MTZ,GSL,107901,5,5,4312.6,0.0,0.0399,Young=159.94; HalfMature=161.67; NearMature=168.14; Mature=167.53; Overmature=163.69
+MTZ,SOS,107901,5,5,22832.7,0.0,0.2116,Young=134.10; HalfMature=129.38; NearMature=120.70; Mature=117.37; Overmature=116.77
+MTZ,EOS,107901,5,5,26507.1,0.0,0.2456,Young=294.03; HalfMature=291.05; NearMature=288.84; Mature=284.90; Overmature=280.46
+WTZ,GSL,66267,5,5,5532.8,0.0,0.0834,Young=191.62; HalfMature=199.42; NearMature=196.93; Mature=199.55; Overmature=164.90
+WTZ,SOS,66267,5,5,4185.4,0.0,0.0631,Young=111.41; HalfMature=106.06; NearMature=105.07; Mature=103.10; Overmature=119.00
+WTZ,EOS,66267,5,5,8058.1,0.0,0.1215,Young=303.03; HalfMature=305.47; NearMature=302.00; Mature=302.66; Overmature=283.89
+STZ,GSL,136351,5,5,10295.0,0.0,0.0755,Young=245.67; HalfMature=252.05; NearMature=252.62; Mature=247.21; Overmature=237.43
+STZ,SOS,136351,5,5,797.3,2.949013739317435e-171,0.0058,Young=75.45; HalfMature=78.29; NearMature=80.24; Mature=79.73; Overmature=80.24
+STZ,EOS,136351,5,5,14415.8,0.0,0.1057,Young=321.11; HalfMature=330.34; NearMature=332.86; Mature=326.94; Overmature=317.67
+TZ,GSL,11761,5,5,150.7,1.4279037064784436e-31,0.0125,Young=234.02; HalfMature=233.96; NearMature=249.21; Mature=258.71; Overmature=255.87
+TZ,SOS,11761,5,5,139.5,3.545800768122066e-29,0.0115,Young=105.72; HalfMature=99.77; NearMature=104.37; Mature=101.57; Overmature=94.47
+TZ,EOS,11761,5,5,555.7,6.012599463091116e-119,0.0469,Young=339.73; HalfMature=333.73; NearMature=353.58; Mature=360.27; Overmature=350.34
+PZ,GSL,32776,5,5,1139.2,2.4111956867453846e-245,0.0346,Young=145.50; HalfMature=172.68; NearMature=181.76; Mature=188.22; Overmature=179.84
+PZ,SOS,32776,5,5,870.1,5.100643767491476e-187,0.0264,Young=146.69; HalfMature=127.67; NearMature=121.67; Mature=116.36; Overmature=121.49
+PZ,EOS,32776,5,5,1599.9,0.0,0.0487,Young=292.19; HalfMature=300.35; NearMature=303.42; Mature=304.58; Overmature=301.33
